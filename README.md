@@ -1,38 +1,38 @@
 <p align="center">
-  <img src="./assets/lintnk.jpg" width="100%" alt="LinTnk 的工作台，示波器、键盘、NAS 和红外网关">
+  <img src="./assets/lintnk.jpg" width="100%" alt="LinTnk’s workbench with an oscilloscope, keyboard, NAS and infrared hub">
 </p>
 
 <p align="center">
-  <strong>Forward Deployed Engineer</strong> · <a href="https://github.com/linw-dev/linw-dev/blob/main/README.en.md" title="English">EN</a>
+  <strong>Forward Deployed Engineer</strong> · <a href="https://github.com/linw-dev/linw-dev/blob/main/README.zh-CN.md">中文</a>
 </p>
 
-你好，我是 **LinTnk**。白天，我在云仓现场把 AI 接入一线作业。下班后，我喜欢折腾软硬件，哪怕只是为了少找一次遥控器、少切一次窗口。
+Hi, I’m **LinTnk**. I help warehouse teams use AI in their day-to-day work. At home, I tinker with hardware and software so I can spend less time hunting for remotes or switching between apps.
 
-## 把遥控器接入 Home&nbsp;Assistant
+## Bringing my remotes into Home&nbsp;Assistant
 
-为了在 NAS 上管理家里的遥控器，我改造了 [Tomer Klein 的原项目](https://github.com/t0mer/broadlinkmanager-docker)。我的 [**BroadlinkManager 非官方分支**](https://github.com/linw-dev/broadlinkmanager-docker) 支持用 Docker Compose 部署，重建容器后仍能保留遥控码。
+I wanted to manage my remotes from my home NAS, so I built [**an unofficial fork of BroadlinkManager**](https://github.com/linw-dev/broadlinkmanager-docker) based on [Tomer Klein’s project](https://github.com/t0mer/broadlinkmanager-docker).
 
-以空调为例，在浏览器里逐个学习和测试红外按键，就能导出 Home Assistant 配置或 SmartIR 文件。换成射频遥控器，还可以在学习信号时手动指定频率。
+To set up my AC, I can record and test each infrared command in the browser, then export a Home Assistant configuration or SmartIR files. I also improved data persistence with Docker Compose and added a manual frequency option for learning RF commands.
 
-[![红外遥控器发出信号，BroadLink 学习按键，导出 YAML 后由用户导入 Home Assistant](./assets/infrared.svg)](https://github.com/linw-dev/broadlinkmanager-docker/blob/master/README.zh-CN.md#home-assistant-配置生成器)
+[![An IR remote sends a command to BroadLink. The user exports YAML and imports it into Home Assistant.](./assets/infrared.svg)](https://github.com/linw-dev/broadlinkmanager-docker#home-assistant-generator)
 
-[NAS 部署](https://github.com/linw-dev/broadlinkmanager-docker/blob/master/README.zh-CN.md#在-nas-上快速启动) &nbsp;·&nbsp; [界面截图](https://github.com/linw-dev/broadlinkmanager-docker/blob/master/README.zh-CN.md#fork-功能截图) &nbsp;·&nbsp; [我的提交](https://github.com/linw-dev/broadlinkmanager-docker/commit/3febce977e6356d8c7eeeb2c1ed10ee49c13c215)
+[NAS setup](https://github.com/linw-dev/broadlinkmanager-docker#quick-start-on-a-nas) &nbsp;·&nbsp; [Screenshots](https://github.com/linw-dev/broadlinkmanager-docker#fork-feature-screenshots) &nbsp;·&nbsp; [Commit](https://github.com/linw-dev/broadlinkmanager-docker/commit/3febce977e6356d8c7eeeb2c1ed10ee49c13c215)
 
-## 在 Mac 上少切一次窗口
+## Translating text in place
 
-**macOS 菜单栏工具** &nbsp; `构思中`
+**macOS menu bar tool** &nbsp; `Planned`
 
-写邮件时，我想选中一段话，翻译或润色后直接写回原处。我还打算加上摘要和格式转换功能，并把这个小工具开源。
+When I’m drafting an email, I’d like to select a passage, translate or polish it, and put the result right back into the draft. I plan to open-source the tool and include options to summarize and reformat text.
 
 <details>
-<summary><strong>我为什么喜欢折腾</strong></summary>
+<summary><strong>How I got into tinkering</strong></summary>
 
-小时候玩游戏，我总好奇外挂是怎么改变游戏行为的。为了弄明白这件事，我开始学编程。后来一路摸索软件保护、逆向工程和系统安全，还自学了渗透测试。
+As a kid, I was curious about how cheats changed the way games behaved. I started programming to find out. I went on to explore software protection, reverse engineering and systems security. Later, I taught myself penetration testing.
 
-现在遇到好用的工具，我还是习惯先拆开看看它是怎么工作的，再试着把它改得更顺手。
+I still like taking a tool apart to see how it works, then putting it back together in a way that suits me better.
 
 </details>
 
 ---
 
-<p align="center"><strong>科技改变生活，生命不息，折腾不止。</strong></p>
+<p align="center"><strong>Make everyday life a little better with technology. Keep tinkering.</strong></p>
