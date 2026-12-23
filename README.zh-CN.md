@@ -15,7 +15,7 @@
 
 写邮件时，我不想为翻译一句话切换窗口，就做了 [**OneclickAI**](https://github.com/linw-dev/OneclickAI)。在 Mac 上选中原文，对比两份 AI 译文，选一份写回草稿。它还能离线修复从 PDF 复制出来的断行。
 
-[源码预览](https://github.com/linw-dev/OneclickAI/releases/tag/v1.1.0) · [本地编译](https://github.com/linw-dev/OneclickAI/blob/main/README_ZH.md#快速开始) · [界面截图](https://github.com/linw-dev/OneclickAI/blob/main/README_ZH.md#在当前编辑器里完成操作)
+[源码预览](https://github.com/linw-dev/OneclickAI/releases/tag/v1.2.0) · [本地编译](https://github.com/linw-dev/OneclickAI/blob/v1.2.0/README_ZH.md#快速开始) · [界面截图](https://github.com/linw-dev/OneclickAI/blob/v1.2.0/README_ZH.md#在原来的编辑器里使用)
 
 <details>
 <summary><strong>删掉换行，要不要补个空格？</strong></summary>
@@ -30,7 +30,7 @@
 
 我会看断行两侧的字符。英文单词之间通常要留空格，中文字符之间、连字符后面就直接接上。遇到空行，保留分段。
 
-[看 Swift 实现](https://github.com/linw-dev/OneclickAI/blob/v1.1.0/Sources/OneclickAI/Service/Workflow/LocalTextAction.swift#L91-L101) · [看测试用例](https://github.com/linw-dev/OneclickAI/blob/v1.1.0/Tests/OneclickAITests/WorkbenchTests.swift#L5-L8)
+[看 Swift 实现](https://github.com/linw-dev/OneclickAI/blob/v1.2.0/Sources/OneclickCore/TextLines.swift#L163-L180) · [看测试用例](https://github.com/linw-dev/OneclickAI/blob/v1.2.0/Tests/OneclickAITests/WorkbenchTests.swift#L5-L8)
 
 </details>
 
