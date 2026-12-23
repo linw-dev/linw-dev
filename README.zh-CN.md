@@ -9,7 +9,7 @@
   <strong>Forward Deployed Engineer</strong> · <a href="https://github.com/linw-dev" title="English">EN</a>
 </p>
 
-你好，我是 **LinTnk**。白天在云仓一线和同事一起做 AI 工具，晚上回家写 Swift，顺便教空调听 NAS 的话。
+你好，我是 **LinTnk**。白天在云仓一线和同事一起做 AI 工具，晚上用 Swift 写 Mac 应用，用 Kotlin 折腾 Pixel，顺便教空调听 NAS 的话。
 
 [![OneclickAI · macOS · Swift](./assets/oneclick.svg)](https://github.com/linw-dev/OneclickAI)
 
@@ -50,6 +50,23 @@
 [默认设置](https://github.com/linw-dev/broadlinkmanager-docker/blob/3febce977e6356d8c7eeeb2c1ed10ee49c13c215/broadlinkmanager/web/src/pages/HAPage.tsx#L45-L49) · [计算公式](https://github.com/linw-dev/broadlinkmanager-docker/blob/3febce977e6356d8c7eeeb2c1ed10ee49c13c215/broadlinkmanager/web/src/pages/HAPage.tsx#L259) · [配置生成器](https://github.com/linw-dev/broadlinkmanager-docker/blob/3febce977e6356d8c7eeeb2c1ed10ee49c13c215/broadlinkmanager/web/src/lib/haYaml.ts#L363-L380)
 
 这是我基于 [Tomer Klein 的原项目](https://github.com/t0mer/broadlinkmanager-docker) 维护的非官方分支。
+
+</details>
+
+[![Pixel 助手 · Android · Kotlin](./assets/pixel-helper.svg)](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md)
+
+Pixel 上显示「IMS 已注册」，Wi-Fi 通话却用不了。为了弄清两张卡各自走的是蜂窝网络还是 Wi-Fi，我做了 [**Pixel 助手**](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md)。现在可以沿着时间轴回看 WLAN 语音什么时候恢复，再对照当时的 4G 和 5G 信号变化。
+
+[界面截图](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md#界面预览) · [设备与权限](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md#设备与权限) · [从源码构建](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md#从源码构建)
+
+<details>
+<summary><strong>采集了 65 秒，怎么只算了 15 秒？</strong></summary>
+
+我在测试里模拟了四次读数，分别在第 **0、5、15、65 秒**。最后两次读数之间空了 50 秒。这段时间里，手机一直掉线了，还是采集暂停了？
+
+采样间隔设为 5 秒时，我把超过 12.5 秒的空档标为未知。这样，只有前 **15 秒**参与在线率计算，剩下的 50 秒仍然保留在时间轴上。
+
+[看 Kotlin 实现](https://github.com/linw-dev/pixel-helper/blob/v4.0.0/src/cn/lin/wificalling/WatchLog.kt#L94-L106) · [看四次采样](https://github.com/linw-dev/pixel-helper/blob/v4.0.0/tests/WatchLogTest.java#L16-L25)
 
 </details>
 

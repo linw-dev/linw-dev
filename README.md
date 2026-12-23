@@ -9,7 +9,7 @@
   <strong>Forward Deployed Engineer</strong> · <a href="https://github.com/linw-dev/linw-dev/blob/main/README.zh-CN.md">中文</a>
 </p>
 
-Hi, I’m **LinTnk**. By day, I build AI tools alongside warehouse teams. By night, I write Swift and teach my air conditioner to take orders from a NAS.
+Hi, I’m **LinTnk**. By day, I build AI tools alongside warehouse teams. By night, I write Swift for my Mac, build Android tools in Kotlin and teach my air conditioner to take orders from a NAS.
 
 [![OneclickAI · macOS · Swift](./assets/oneclick.svg)](https://github.com/linw-dev/OneclickAI)
 
@@ -50,6 +50,23 @@ The default grid has **2 modes × 4 fan settings × 14 temperatures** (17–30 �
 [Default settings](https://github.com/linw-dev/broadlinkmanager-docker/blob/3febce977e6356d8c7eeeb2c1ed10ee49c13c215/broadlinkmanager/web/src/pages/HAPage.tsx#L45-L49) · [The count](https://github.com/linw-dev/broadlinkmanager-docker/blob/3febce977e6356d8c7eeeb2c1ed10ee49c13c215/broadlinkmanager/web/src/pages/HAPage.tsx#L259) · [YAML generator](https://github.com/linw-dev/broadlinkmanager-docker/blob/3febce977e6356d8c7eeeb2c1ed10ee49c13c215/broadlinkmanager/web/src/lib/haYaml.ts#L363-L380)
 
 This is my unofficial fork of [Tomer Klein’s original project](https://github.com/t0mer/broadlinkmanager-docker).
+
+</details>
+
+[![Pixel Helper · Android · Kotlin](./assets/pixel-helper.svg)](https://github.com/linw-dev/pixel-helper)
+
+My Pixel can show “IMS registered” even when Wi-Fi Calling is unavailable. I built [**Pixel Helper**](https://github.com/linw-dev/pixel-helper) to see which network each SIM registered on and when Wi-Fi voice became available. I can replay a session alongside changes in LTE and 5G signal strength.
+
+[Screenshots](https://github.com/linw-dev/pixel-helper#screenshots) · [Device support](https://github.com/linw-dev/pixel-helper#device-support) · [Build from source](https://github.com/linw-dev/pixel-helper#build)
+
+<details>
+<summary><strong>Where did 50 seconds go?</strong></summary>
+
+One test simulates a phone reporting its status at **0, 5, 15 and 65 seconds**. The last two readings are 50 seconds apart. Was the phone offline that whole time, or did sampling pause?
+
+With a five-second sampling interval, I count gaps longer than 12.5 seconds as unknown. That leaves **15 seconds** of observations for the availability calculation. The missing 50 seconds still show up on the timeline.
+
+[Read the Kotlin rule](https://github.com/linw-dev/pixel-helper/blob/v4.0.0/src/cn/lin/wificalling/WatchLog.kt#L94-L106) · [See the four samples](https://github.com/linw-dev/pixel-helper/blob/v4.0.0/tests/WatchLogTest.java#L16-L25)
 
 </details>
 
