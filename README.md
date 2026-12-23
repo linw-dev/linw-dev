@@ -57,7 +57,7 @@ This is my unofficial fork of [Tomer Klein’s original project](https://github.
 
 My Pixel can show “IMS registered” even when Wi-Fi Calling is unavailable. I built [**Pixel Helper**](https://github.com/linw-dev/pixel-helper) to see which network each SIM registered on and when Wi-Fi voice became available. I can replay a session alongside changes in LTE and 5G signal strength.
 
-[Screenshots](https://github.com/linw-dev/pixel-helper#screenshots) · [Device support](https://github.com/linw-dev/pixel-helper#device-support) · [Build from source](https://github.com/linw-dev/pixel-helper#build)
+[Try the interactive replay](https://linw-dev.github.io/pixel-helper/replay.html) · [Screenshots](https://github.com/linw-dev/pixel-helper#screenshots) · [Device support](https://github.com/linw-dev/pixel-helper#device-support) · [Build from source](https://github.com/linw-dev/pixel-helper#build)
 
 <details>
 <summary><strong>Where did 50 seconds go?</strong></summary>
