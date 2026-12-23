@@ -1,44 +1,74 @@
 <p align="center">
-  <img src="./assets/lintnk.jpg" width="100%" alt="LinTnk 的工作台，示波器、键盘、NAS 和红外网关">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/night.webp">
+  <img width="100%" src="./assets/day.webp" alt="LinTnk · 白天，小橙机器人在港口仓库打包。夜里，它回到阁楼写代码。">
+</picture>
 </p>
 
 <p align="center">
   <strong>Forward Deployed Engineer</strong> · <a href="https://github.com/linw-dev" title="English">EN</a>
 </p>
 
-你好，我是 **LinTnk**。白天，我在云仓现场把 AI 接入一线作业。下班后，我喜欢折腾软硬件，哪怕只是为了少切一次窗口、少找一次遥控器。
+你好，我是 **LinTnk**。白天在云仓一线和同事一起做 AI 工具，晚上回家写 Swift，顺便教空调听 NAS 的话。
 
-## [OneclickAI](https://github.com/linw-dev/OneclickAI) · 在 Mac 上少切一次窗口
+[![OneclickAI · macOS · Swift](./assets/oneclick.svg)](https://github.com/linw-dev/OneclickAI)
 
-写邮件时，我不想为了翻译一句话就切到别的应用，于是做了这个原生 macOS 菜单栏工具。配置好两家 AI 服务后，就能选中原文，在浮窗里对比译文，挑一句更合适的写回草稿。
+写邮件时，我不想为翻译一句话切换窗口，就做了 [**OneclickAI**](https://github.com/linw-dev/OneclickAI)。在 Mac 上选中原文，对比两份 AI 译文，选一份写回草稿。它还能离线修复从 PDF 复制出来的断行。
 
-从 PDF 复制文字时多出来的换行，也能用它离线修复。
-
-<p align="center">
-  <a href="https://github.com/linw-dev/OneclickAI/blob/main/README_ZH.md#在当前编辑器里完成操作"><img src="https://raw.githubusercontent.com/linw-dev/OneclickAI/main/docs/images/comparison.png" width="420" alt="OneclickAI 浮窗展示两份示例译文，可复制、增添或替换选中文字"></a>
-</p>
-
-[v1.1.0 源码预览版](https://github.com/linw-dev/OneclickAI/releases/tag/v1.1.0) · 需要在 Mac 上用 Swift 6 [自行编译](https://github.com/linw-dev/OneclickAI/blob/main/README_ZH.md#快速开始)。
-
-## 把遥控器接入 Home&nbsp;Assistant
-
-为了在 NAS 上管理家里的遥控器，我改造了 [Tomer Klein 的原项目](https://github.com/t0mer/broadlinkmanager-docker)。我的 [**BroadlinkManager 非官方分支**](https://github.com/linw-dev/broadlinkmanager-docker) 支持用 Docker Compose 部署，重建容器后仍能保留遥控码。
-
-以空调为例，在浏览器里逐个学习和测试红外按键，就能导出 Home Assistant 配置或 SmartIR 文件。换成射频遥控器，还可以在学习信号时手动指定频率。
-
-[![红外遥控器发出信号，BroadLink 学习按键，导出 YAML 后由用户导入 Home Assistant](./assets/infrared.svg)](https://github.com/linw-dev/broadlinkmanager-docker/blob/master/README.zh-CN.md#home-assistant-配置生成器)
-
-[NAS 部署](https://github.com/linw-dev/broadlinkmanager-docker/blob/master/README.zh-CN.md#在-nas-上快速启动) &nbsp;·&nbsp; [界面截图](https://github.com/linw-dev/broadlinkmanager-docker/blob/master/README.zh-CN.md#fork-功能截图) &nbsp;·&nbsp; [我的提交](https://github.com/linw-dev/broadlinkmanager-docker/commit/3febce977e6356d8c7eeeb2c1ed10ee49c13c215)
+[源码预览](https://github.com/linw-dev/OneclickAI/releases/tag/v1.1.0) · [本地编译](https://github.com/linw-dev/OneclickAI/blob/main/README_ZH.md#快速开始) · [界面截图](https://github.com/linw-dev/OneclickAI/blob/main/README_ZH.md#在当前编辑器里完成操作)
 
 <details>
-<summary><strong>我为什么喜欢折腾</strong></summary>
+<summary><strong>删掉换行，要不要补个空格？</strong></summary>
 
-小时候玩游戏，我总好奇外挂是怎么改变游戏行为的。为了弄明白这件事，我开始学编程。后来一路摸索软件保护、逆向工程和系统安全，还自学了渗透测试。
+下面三个例子取自单元测试，↵ 代表换行。
 
-现在遇到好用的工具，我还是习惯先拆开看看它是怎么工作的，再试着把它改得更顺手。
+| 从 PDF 复制 | 本地修复后 |
+| --- | --- |
+| It is a↵line break. | It is a line break. |
+| 这是一段↵测试。 | 这是一段测试。 |
+| well-↵known | well-known |
+
+我会看断行两侧的字符。英文单词之间通常要留空格，中文字符之间、连字符后面就直接接上。遇到空行，保留分段。
+
+[看 Swift 实现](https://github.com/linw-dev/OneclickAI/blob/v1.1.0/Sources/OneclickAI/Service/Workflow/LocalTextAction.swift#L91-L101) · [看测试用例](https://github.com/linw-dev/OneclickAI/blob/v1.1.0/Tests/OneclickAITests/WorkbenchTests.swift#L5-L8)
+
+</details>
+
+[![BroadlinkManager · Home Assistant · NAS](./assets/broadlink.svg)](https://github.com/linw-dev/broadlinkmanager-docker)
+
+我的 [**BroadlinkManager 分支**](https://github.com/linw-dev/broadlinkmanager-docker) 能在浏览器里学习和测试红外按键，导出 Home Assistant 配置或 SmartIR 文件。学习射频遥控器信号时，也可以手动指定频率。
+
+[NAS 部署](https://github.com/linw-dev/broadlinkmanager-docker/blob/master/README.zh-CN.md#在-nas-上快速启动) · [界面截图](https://github.com/linw-dev/broadlinkmanager-docker/blob/master/README.zh-CN.md#fork-功能截图) · [分支改动](https://github.com/linw-dev/broadlinkmanager-docker/commit/3febce977e6356d8c7eeeb2c1ed10ee49c13c215)
+
+<details>
+<summary><strong>一只空调遥控器，113 个位置？</strong></summary>
+
+空调遥控器一次可以发出一整组设置。同样是制冷 24 °C，低风和高风对应的红外信号也可能不同，所以我给它们各留了一个位置。
+
+默认网格有 **2 种模式 × 4 档风速 × 14 个温度**（17–30 °C），共 112 种组合。再加上单独的**关机**键，正好 113 个。你可以根据自己的空调调整范围。
+
+[默认设置](https://github.com/linw-dev/broadlinkmanager-docker/blob/3febce977e6356d8c7eeeb2c1ed10ee49c13c215/broadlinkmanager/web/src/pages/HAPage.tsx#L45-L49) · [计算公式](https://github.com/linw-dev/broadlinkmanager-docker/blob/3febce977e6356d8c7eeeb2c1ed10ee49c13c215/broadlinkmanager/web/src/pages/HAPage.tsx#L259) · [配置生成器](https://github.com/linw-dev/broadlinkmanager-docker/blob/3febce977e6356d8c7eeeb2c1ed10ee49c13c215/broadlinkmanager/web/src/lib/haYaml.ts#L363-L380)
+
+这是我基于 [Tomer Klein 的原项目](https://github.com/t0mer/broadlinkmanager-docker) 维护的非官方分支。
 
 </details>
 
 ---
+
+<details>
+<summary><strong>📦 拆开最后一个包裹</strong></summary>
+
+小时候玩游戏，我总想弄明白外挂是怎么改变游戏行为的。为了找到答案，我学了编程，后来又摸索逆向工程和系统安全。这个像素世界，算是给那时候的自己留个彩蛋。
+
+我把白班和夜班都做成了桌面壁纸。两张图里，小黑猫分别睡在哪儿？点开场景就能拿到 PNG 原图。
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/linw-dev/linw-dev/main/assets/wallpapers/day.png"><img src="./assets/wallpapers/day-preview.webp" width="49%" alt="白班 · 港口仓库壁纸"></a>
+  <a href="https://raw.githubusercontent.com/linw-dev/linw-dev/main/assets/wallpapers/night.png"><img src="./assets/wallpapers/night-preview.webp" width="49%" alt="夜班 · 阁楼工作台壁纸"></a>
+</p>
+
+<p align="center"><a href="https://raw.githubusercontent.com/linw-dev/linw-dev/main/assets/wallpapers/day.png">白班</a> &nbsp;·&nbsp; <a href="https://raw.githubusercontent.com/linw-dev/linw-dev/main/assets/wallpapers/night.png">夜班</a></p>
+
+</details>
 
 <p align="center"><strong>科技改变生活，生命不息，折腾不止。</strong></p>

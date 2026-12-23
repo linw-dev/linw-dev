@@ -1,44 +1,74 @@
 <p align="center">
-  <img src="./assets/lintnk.jpg" width="100%" alt="LinTnk’s workbench with an oscilloscope, keyboard, NAS and infrared hub">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/night.webp">
+  <img width="100%" src="./assets/day.webp" alt="LinTnk · An orange robot packs orders by the harbor by day and writes code at home by night.">
+</picture>
 </p>
 
 <p align="center">
   <strong>Forward Deployed Engineer</strong> · <a href="https://github.com/linw-dev/linw-dev/blob/main/README.zh-CN.md">中文</a>
 </p>
 
-Hi, I’m **LinTnk**. I help warehouse teams use AI in their day-to-day work. At home, I tinker with hardware and software so I can spend less time switching between apps or hunting for remotes.
+Hi, I’m **LinTnk**. By day, I build AI tools alongside warehouse teams. By night, I write Swift and teach my air conditioner to take orders from a NAS.
 
-## [OneclickAI](https://github.com/linw-dev/OneclickAI) · Translating text in place
+[![OneclickAI · macOS · Swift](./assets/oneclick.svg)](https://github.com/linw-dev/OneclickAI)
 
-I built this macOS menu bar app to translate a sentence without leaving an email draft. With two AI providers configured, you can compare translations in a floating panel and write the one you prefer back into the draft.
+I built [**OneclickAI**](https://github.com/linw-dev/OneclickAI) for the Mac menu bar so I can compare two AI translations without leaving an email draft. It also fixes awkward line breaks in text copied from PDFs, entirely offline.
 
-It also fixes awkward line breaks in text copied from PDFs, entirely offline.
-
-<p align="center">
-  <a href="https://github.com/linw-dev/OneclickAI#stay-in-the-editor"><img src="https://raw.githubusercontent.com/linw-dev/OneclickAI/main/docs/images/comparison.png" width="420" alt="OneclickAI’s floating panel shows two sample translations and controls to copy, append or replace the selected text"></a>
-</p>
-
-[v1.1.0 source preview](https://github.com/linw-dev/OneclickAI/releases/tag/v1.1.0) · [Build on your Mac](https://github.com/linw-dev/OneclickAI#start-here) with Swift 6.
-
-## Bringing my remotes into Home&nbsp;Assistant
-
-I wanted to manage my remotes from my home NAS, so I built [**an unofficial fork of BroadlinkManager**](https://github.com/linw-dev/broadlinkmanager-docker) based on [Tomer Klein’s project](https://github.com/t0mer/broadlinkmanager-docker).
-
-To set up my AC, I can record and test each infrared command in the browser, then export a Home Assistant configuration or SmartIR files. I also improved data persistence with Docker Compose and added a manual frequency option for learning RF commands.
-
-[![An IR remote sends a command to BroadLink. The user exports YAML and imports it into Home Assistant.](./assets/infrared.svg)](https://github.com/linw-dev/broadlinkmanager-docker#home-assistant-generator)
-
-[NAS setup](https://github.com/linw-dev/broadlinkmanager-docker#quick-start-on-a-nas) &nbsp;·&nbsp; [Screenshots](https://github.com/linw-dev/broadlinkmanager-docker#fork-feature-screenshots) &nbsp;·&nbsp; [Commit](https://github.com/linw-dev/broadlinkmanager-docker/commit/3febce977e6356d8c7eeeb2c1ed10ee49c13c215)
+[Source preview](https://github.com/linw-dev/OneclickAI/releases/tag/v1.1.0) · [Build](https://github.com/linw-dev/OneclickAI#start-here) · [Screenshots](https://github.com/linw-dev/OneclickAI#stay-in-the-editor)
 
 <details>
-<summary><strong>How I got into tinkering</strong></summary>
+<summary><strong>When does ↵ become a space?</strong></summary>
 
-As a kid, I was curious about how cheats changed the way games behaved. I started programming to find out. I went on to explore software protection, reverse engineering and systems security. Later, I taught myself penetration testing.
+These three examples come from the tests. Each ↵ marks a line break.
 
-I still like taking a tool apart to see how it works, then putting it back together in a way that suits me better.
+| Copied from a PDF | Joined locally |
+| --- | --- |
+| It is a↵line break. | It is a line break. |
+| 这是一段↵测试。 | 这是一段测试。 |
+| well-↵known | well-known |
+
+I check the characters on both sides of the break. English words usually need a space. I skip the space between Chinese characters or after a hyphen. An empty line still starts a new paragraph.
+
+[Read the Swift rule](https://github.com/linw-dev/OneclickAI/blob/v1.1.0/Sources/OneclickAI/Service/Workflow/LocalTextAction.swift#L91-L101) · [Check the tests](https://github.com/linw-dev/OneclickAI/blob/v1.1.0/Tests/OneclickAITests/WorkbenchTests.swift#L5-L8)
+
+</details>
+
+[![BroadlinkManager · Home Assistant · NAS](./assets/broadlink.svg)](https://github.com/linw-dev/broadlinkmanager-docker)
+
+My [**BroadlinkManager fork**](https://github.com/linw-dev/broadlinkmanager-docker) learns infrared commands and generates Home Assistant or SmartIR files in the browser. For RF remotes, I added the option to set the frequency by hand.
+
+[NAS setup](https://github.com/linw-dev/broadlinkmanager-docker#quick-start-on-a-nas) · [Screenshots](https://github.com/linw-dev/broadlinkmanager-docker#fork-feature-screenshots) · [Commit](https://github.com/linw-dev/broadlinkmanager-docker/commit/3febce977e6356d8c7eeeb2c1ed10ee49c13c215)
+
+<details>
+<summary><strong>One AC remote, 113 slots?</strong></summary>
+
+An AC remote can send a whole setting in one infrared message. Cooling at 24 °C with the fan on low gets its own slot, separate from cooling at 24 °C with the fan on high.
+
+The default grid has **2 modes × 4 fan settings × 14 temperatures** (17–30 °C). That’s 112 combinations, plus one for **off**. You can change the range to match your unit.
+
+[Default settings](https://github.com/linw-dev/broadlinkmanager-docker/blob/3febce977e6356d8c7eeeb2c1ed10ee49c13c215/broadlinkmanager/web/src/pages/HAPage.tsx#L45-L49) · [The count](https://github.com/linw-dev/broadlinkmanager-docker/blob/3febce977e6356d8c7eeeb2c1ed10ee49c13c215/broadlinkmanager/web/src/pages/HAPage.tsx#L259) · [YAML generator](https://github.com/linw-dev/broadlinkmanager-docker/blob/3febce977e6356d8c7eeeb2c1ed10ee49c13c215/broadlinkmanager/web/src/lib/haYaml.ts#L363-L380)
+
+This is my unofficial fork of [Tomer Klein’s original project](https://github.com/t0mer/broadlinkmanager-docker).
 
 </details>
 
 ---
 
-<p align="center"><strong>Make everyday life a little better with technology. Keep tinkering.</strong></p>
+<details>
+<summary><strong>📦 Open the last parcel</strong></summary>
+
+I got into programming as a kid because I wanted to understand how game cheats worked. That curiosity took me into reverse engineering and systems security. The pixel art is a little nod to those games.
+
+I turned both shifts into desktop wallpapers. Can you spot where the cat sleeps in each one? Click a scene for the full-size PNG.
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/linw-dev/linw-dev/main/assets/wallpapers/day.png"><img src="./assets/wallpapers/day-preview.webp" width="49%" alt="Day shift · warehouse wallpaper"></a>
+  <a href="https://raw.githubusercontent.com/linw-dev/linw-dev/main/assets/wallpapers/night.png"><img src="./assets/wallpapers/night-preview.webp" width="49%" alt="Night shift · workshop wallpaper"></a>
+</p>
+
+<p align="center"><a href="https://raw.githubusercontent.com/linw-dev/linw-dev/main/assets/wallpapers/day.png">Day shift</a> &nbsp;·&nbsp; <a href="https://raw.githubusercontent.com/linw-dev/linw-dev/main/assets/wallpapers/night.png">Night shift</a></p>
+
+</details>
+
+<p align="center"><strong>Stay curious. Keep tinkering.</strong></p>
