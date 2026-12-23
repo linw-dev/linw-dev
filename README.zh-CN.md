@@ -55,9 +55,9 @@
 
 [![Pixel 助手 · Android · Kotlin](./assets/pixel-helper.svg)](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md)
 
-Pixel 上显示「IMS 已注册」，Wi-Fi 通话却用不了。为了弄清两张卡各自走的是蜂窝网络还是 Wi-Fi，我做了 [**Pixel 助手**](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md)。现在可以沿着时间轴回看 WLAN 语音什么时候恢复，再对照当时的 4G 和 5G 信号变化。
+Pixel 上显示「IMS 已注册」，Wi-Fi 通话却用不了。我做了 [**Pixel 助手**](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md)，把每张 SIM 的注册路径和 WLAN 语音状态放在同一条时间轴上。4.1 还支持免 Root 记录网络切换，看看连上 Wi-Fi 后过了多久，Android 才确认能联网。
 
-[在线体验采集回放](https://linw-dev.github.io/pixel-helper/replay.html) · [界面截图](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md#界面预览) · [设备与权限](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md#设备与权限) · [从源码构建](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md#从源码构建)
+[免 Root 网络示例](https://linw-dev.github.io/pixel-helper/replay.html#network) · [通话回放](https://linw-dev.github.io/pixel-helper/replay.html) · [设备与权限](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md#设备与权限) · [4.1.0 源码与离线回放](https://github.com/linw-dev/pixel-helper/releases/tag/v4.1.0)
 
 <details>
 <summary><strong>采集了 65 秒，怎么只算了 15 秒？</strong></summary>
@@ -66,7 +66,7 @@ Pixel 上显示「IMS 已注册」，Wi-Fi 通话却用不了。为了弄清两�
 
 采样间隔设为 5 秒时，我把超过 12.5 秒的空档标为未知。这样，只有前 **15 秒**参与在线率计算，剩下的 50 秒仍然保留在时间轴上。
 
-[看 Kotlin 实现](https://github.com/linw-dev/pixel-helper/blob/v4.0.0/src/cn/lin/wificalling/WatchLog.kt#L94-L106) · [看四次采样](https://github.com/linw-dev/pixel-helper/blob/v4.0.0/tests/WatchLogTest.java#L16-L25)
+[看 Kotlin 实现](https://github.com/linw-dev/pixel-helper/blob/v4.1.0/src/cn/lin/wificalling/WatchLog.kt#L226-L245) · [看四次采样](https://github.com/linw-dev/pixel-helper/blob/v4.1.0/tests/WatchLogTest.java#L16-L33)
 
 </details>
 
