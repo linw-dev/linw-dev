@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 158" width="960" height="158" role="img" aria-labelledby="title desc">
+  <title id="title">From IR remote to Home Assistant</title>
+  <desc id="desc">Learn infrared commands with BroadLink, export a YAML file, then import the file into Home Assistant.</desc>
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1" fill="#405066" opacity=".42"/>
+    </pattern>
+    <linearGradient id="surface" x2="0" y2="1">
+      <stop stop-color="#122030"/><stop offset="1" stop-color="#080f19"/>
+    </linearGradient>
+    <linearGradient id="case" x2=".3" y2="1">
+      <stop stop-color="#394758"/><stop offset="1" stop-color="#121f2e"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ffb648" stop-opacity=".82"/><stop offset="1" stop-color="#ff8e10" stop-opacity="0"/>
+    </radialGradient>
+    <g id="pulse">
+      <circle r="13" fill="url(#glow)"/>
+      <circle r="4.5" fill="#ffae34"/>
+      <circle r="2.3" fill="#fff8dc"/>
+    </g>
+    <g id="wire" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0h54l6 -8h14l6 8h54" stroke="#734e2f" stroke-width="2"/>
+      <path d="M0 0h54l6 -8h14l6 8h54" stroke="#ffae3f" stroke-dasharray="1 6" stroke-width="2"/>
+      <path d="M129 -5l6 5 -6 5" stroke="#ffad38" stroke-width="2.6"/>
+    </g>
+  </defs>
+  <style>
+    .compact {display:none}
+    @media (max-width: 600px) {
+      .wide {display:none}
+      .compact {display:inline}
+    }
+    .signal {opacity:0}
+    @media (prefers-reduced-motion: no-preference) {
+      .signal {animation: transmit 1.15s linear 1 both}
+      .second {animation-delay:1.15s}
+      .third {animation-delay:2.3s}
+      @keyframes transmit {
+        0% {opacity:0; transform:translate(0,0)}
+        9% {opacity:1}
+        40% {transform:translate(54px,0)}
+        46% {transform:translate(60px,-8px)}
+        55% {transform:translate(74px,-8px)}
+        61% {transform:translate(80px,0)}
+        93% {opacity:1}
+        100% {opacity:0; transform:translate(134px,0)}
+      }
+    }
+  </style>
+  <rect width="960" height="158" rx="16" fill="url(#surface)"/>
+  <rect width="960" height="158" rx="16" fill="url(#grid)"/>
+  <g stroke-width="2" stroke="#738294" opacity=".65" fill="none">
+    <path d="M15 20h10M20 15v10M935 20h10M940 15v10M15 138h10M20 133v10M935 138h10M940 133v10"/>
+  </g>
+  <g transform="translate(185 61)"><use href="#wire"/><use href="#pulse" class="signal"/></g>
+  <g transform="translate(413 61)"><use href="#wire"/><use href="#pulse" class="signal second"/></g>
+  <g transform="translate(641 61)"><use href="#wire"/><use href="#pulse" class="signal third"/></g>
+  <g stroke="#f6efe5" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="url(#case)">
+    <g transform="translate(138 63) rotate(21)">
+      <rect x="-15" y="-27" width="30" height="58" rx="8"/>
+      <circle cx="-5" cy="-16" r="4" fill="#ff9f1b" stroke="none"/>
+      <path d="M5 -16h1M-6 -5h2M4 -5h2M-6 3h2M4 3h2M-6 11h2M4 11h2M-5 21h10"/>
+      <path d="M-5 -33q5 -4 10 0M-10 -39q10 -7 20 0" stroke="#ffad38" fill="none"/>
+    </g>
+    <g transform="translate(366 61)">
+      <rect x="-32" y="-8" width="64" height="33" rx="10"/>
+      <rect x="-32" y="-15" width="64" height="28" rx="11"/>
+      <path d="M-15 -25q15 -12 30 0M-8 -20q8 -6 16 0" fill="none" stroke="#ffad38"/>
+      <circle cy="19" r="2.6" fill="#55e6ec" stroke="none"/>
+    </g>
+    <g transform="translate(594 60)">
+      <path d="M-18 -30h25l16 16v39q0 5 -5 5h-36q-5 0 -5 -5v-50q0 -5 5 -5z"/>
+      <path d="M7 -30v16h16" fill="none"/>
+      <path d="M-12 -6h6M-12 4h6M-12 14h6" stroke="#ffad38"/>
+      <path d="M1 -6h2M1 4h10M1 14h10"/>
+    </g>
+    <g transform="translate(822 60)">
+      <path d="M-30 -2L0 -31 30 -2v25q0 6 -6 6h-48q-6 0 -6 -6z"/>
+      <path d="M0 28v-35M-14 4L0 18 14 4" stroke="#58dbe3" fill="none"/>
+      <g fill="#58dbe3" stroke="none">
+        <circle cy="-7" r="4.8"/><circle cx="-14" cy="4" r="4.8"/><circle cx="14" cy="4" r="4.8"/>
+      </g>
+    </g>
+  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#f2f4fa">
+    <g class="wide">
+      <text x="138" y="130">IR remote</text>
+      <text x="366" y="130">BroadLink</text>
+      <text x="594" y="130">YAML</text>
+      <text x="822" y="130">Home Assistant</text>
+    </g>
+    <g class="compact" font-size="34">
+      <text x="138" y="136">IR</text>
+      <text x="366" y="136">BroadLink</text>
+      <text x="594" y="136">YAML</text>
+      <text x="822" y="136">HA</text>
+    </g>
+  </g>
+</svg>

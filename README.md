@@ -1,156 +1,38 @@
-<a id="top"></a>
+<p align="center">
+  <img src="./assets/lintnk.jpg" width="100%" alt="LinTnk 的工作台，示波器、键盘、NAS 和红外网关">
+</p>
 
-<div align="center">
+<p align="center">
+  <strong>Forward Deployed Engineer</strong> · <a href="https://github.com/linw-dev/linw-dev/blob/main/README.en.md" title="English">EN</a>
+</p>
 
-# Hi, I'm `LinTnk` 👋
+你好，我是 **LinTnk**。白天，我在云仓现场把 AI 接入一线作业。下班后，我喜欢折腾软硬件，哪怕只是为了少找一次遥控器、少切一次窗口。
 
-**Forward Deployed Engineer · Software / Hardware Tinkerer**<br />
-**前沿部署工程师 · 软硬件折腾者**
+## 把遥控器接入 Home&nbsp;Assistant
 
-把好奇心变成能跑起来的东西。<br />
-Turning curiosity into things that work.
+为了在 NAS 上管理家里的遥控器，我改造了 [Tomer Klein 的原项目](https://github.com/t0mer/broadlinkmanager-docker)。我的 [**BroadlinkManager 非官方分支**](https://github.com/linw-dev/broadlinkmanager-docker) 支持用 Docker Compose 部署，重建容器后仍能保留遥控码。
 
-![AI Deployment](https://img.shields.io/badge/AI-Deployment-6C63FF?style=flat-square)
-![macOS](https://img.shields.io/badge/macOS-Native-111111?style=flat-square&logo=apple&logoColor=white)
-![Home Assistant](https://img.shields.io/badge/Home_Assistant-Automation-18BCF2?style=flat-square&logo=homeassistant&logoColor=white)
-![Security Research](https://img.shields.io/badge/Security-Research-2E3440?style=flat-square)
+以空调为例，在浏览器里逐个学习和测试红外按键，就能导出 Home Assistant 配置或 SmartIR 文件。换成射频遥控器，还可以在学习信号时手动指定频率。
 
-[中文](#zh-cn) · [English](#en)
+[![红外遥控器发出信号，BroadLink 学习按键，导出 YAML 后由用户导入 Home Assistant](./assets/infrared.svg)](https://github.com/linw-dev/broadlinkmanager-docker/blob/master/README.zh-CN.md#home-assistant-配置生成器)
 
-</div>
+[NAS 部署](https://github.com/linw-dev/broadlinkmanager-docker/blob/master/README.zh-CN.md#在-nas-上快速启动) &nbsp;·&nbsp; [界面截图](https://github.com/linw-dev/broadlinkmanager-docker/blob/master/README.zh-CN.md#fork-功能截图) &nbsp;·&nbsp; [我的提交](https://github.com/linw-dev/broadlinkmanager-docker/commit/3febce977e6356d8c7eeeb2c1ed10ee49c13c215)
 
----
+## 在 Mac 上少切一次窗口
 
-<a id="zh-cn"></a>
+**macOS 菜单栏工具** &nbsp; `构思中`
 
-## 中文
+写邮件时，我想选中一段话，翻译或润色后直接写回原处。我还打算加上摘要和格式转换功能，并把这个小工具开源。
 
-### 关于我
+<details>
+<summary><strong>我为什么喜欢折腾</strong></summary>
 
-我喜欢拆开黑盒、追问机制，再把答案做成真正能用的东西。
+小时候玩游戏，我总好奇外挂是怎么改变游戏行为的。为了弄明白这件事，我开始学编程。后来一路摸索软件保护、逆向工程和系统安全，还自学了渗透测试。
 
-小学时，身边的人都在玩游戏，我却更好奇游戏外挂背后的运行原理——这份好奇让我开始摸索编程。到了初中，兴趣逐渐延伸到软件保护、逆向工程与系统安全；后来又从新闻报道中接触到渗透测试，靠自己一路探索至今。
+现在遇到好用的工具，我还是习惯先拆开看看它是怎么工作的，再试着把它改得更顺手。
 
-现在，我是一名前沿部署工程师，驻扎在云仓现场，尝试把 AI 真正接入一线流程，让它解决现实世界里的具体问题。
-
-### 一路折腾至今
-
-| 阶段 | 探索方向 |
-| :--- | :--- |
-| 小学 | 从好奇游戏外挂的运行机制开始接触编程 |
-| 初中 | 软件保护、逆向工程与系统安全 |
-| 后来 | 自学渗透测试，建立攻防视角 |
-| 现在 | 在云仓一线推进 AI 场景落地 |
-| 最近 | BroadLink、Home Assistant、家庭自动化与 macOS 原生工具 |
-
-### 项目实践
-
-#### [`broadlinkmanager-docker`](https://github.com/linw-dev/broadlinkmanager-docker)
-
-在改造智能家居的过程中，我开始使用 BroadLink，并 fork 了 `broadlinkmanager-docker`，根据自己的实际环境和使用需求进行了修改。
-
-这次实践很符合我的折腾方式：先理解一个现成工具，再把它改造成适合真实场景的样子。
-
-### 正在孵化
-
-#### 原生 macOS 菜单栏 AI 文本处理工具
-
-我想把常用的 AI 文本操作，变成一套自然、连贯的系统级快捷流：
-
-```text
-选中文本  →  捕获  →  AI 处理  →  结果写回
-```
-
-它会专注于润色、翻译、总结、格式转换等高频场景，并尽量减少在不同应用之间来回切换的打断。项目正在筹备中，计划开源。
-
-### 最近在折腾
-
-- 🏠 用 BroadLink 与 Home Assistant 改造智能家居
-- 📦 在云仓一线推进 AI 场景落地
-- 🍎 打磨原生 macOS 的文本交互体验
-
-### 我感兴趣的方向
-
-`AI 工程化` · `macOS 原生开发` · `自动化` · `Home Assistant`<br />
-`逆向工程` · `安全研究` · `软硬件折腾`
-
-<div align="right">
-
-[Back to top / 返回顶部](#top)
-
-</div>
+</details>
 
 ---
 
-<a id="en"></a>
-
-## English
-
-### About Me
-
-I like opening up black boxes, understanding how things work, and turning what I learn into things people can actually use.
-
-When I was in primary school, most people around me were playing games; I was more interested in how game cheats worked under the hood. That curiosity led me to programming. In middle school, my interests expanded to software protection, reverse engineering, and systems security. I later discovered penetration testing through news reports and continued learning it on my own.
-
-Today, I work as a Forward Deployed Engineer embedded at a cloud warehouse, where I help bring AI into frontline workflows and apply it to concrete, real-world problems.
-
-### The Journey So Far
-
-| Stage | What I explored |
-| :--- | :--- |
-| Primary school | Started learning programming out of curiosity about how game cheats worked |
-| Middle school | Software protection, reverse engineering, and systems security |
-| Later | Self-taught penetration testing and developed an offensive-and-defensive security perspective |
-| Now | Deploying AI use cases on the ground at a cloud warehouse |
-| Recently | BroadLink, Home Assistant, home automation, and native macOS tools |
-
-### Hands-on Project
-
-#### [`broadlinkmanager-docker`](https://github.com/linw-dev/broadlinkmanager-docker)
-
-While rebuilding my smart-home setup, I started using BroadLink and forked `broadlinkmanager-docker`, adapting it to my own environment and needs.
-
-This project captures how I like to tinker: understand an existing tool, then reshape it to fit a real-world setup.
-
-### In the Works
-
-#### A Native macOS Menu Bar Tool for AI-Powered Text Processing
-
-I want to turn common AI text operations into a natural, uninterrupted system-level workflow:
-
-```text
-Select text  →  Capture  →  Process with AI  →  Write back
-```
-
-The tool will focus on frequent tasks such as rewriting, translation, summarization, and format conversion, while reducing the disruption of switching between apps. It is currently in the planning stage and will be open-sourced.
-
-### What I'm Exploring Lately
-
-- 🏠 Rebuilding my smart-home setup with BroadLink and Home Assistant
-- 📦 Deploying practical AI use cases on the ground at a cloud warehouse
-- 🍎 Refining native macOS text interaction workflows
-
-### Areas of Interest
-
-`AI Engineering` · `Native macOS Development` · `Automation` · `Home Assistant`<br />
-`Reverse Engineering` · `Security Research` · `Software & Hardware Tinkering`
-
-<div align="right">
-
-[Back to top / 返回顶部](#top)
-
-</div>
-
----
-
-<div align="center">
-
-这里会持续记录真实场景里的 AI 实践、正在折腾的小工具，<br />
-以及那些从「能不能做到？」开始的项目。
-
-This space documents hands-on AI work in real-world environments, small tools I'm building,<br />
-and projects that begin with a simple question: “Can this be done?”
-
-<sub>科技改变生活，生命不息，折腾不止。 · Technology changes lives. Keep tinkering, always.</sub>
-
-</div>
+<p align="center"><strong>科技改变生活，生命不息，折腾不止。</strong></p>
