@@ -6,7 +6,19 @@
   <strong>Forward Deployed Engineer</strong> · <a href="https://github.com/linw-dev" title="English">EN</a>
 </p>
 
-你好，我是 **LinTnk**。白天，我在云仓现场把 AI 接入一线作业。下班后，我喜欢折腾软硬件，哪怕只是为了少找一次遥控器、少切一次窗口。
+你好，我是 **LinTnk**。白天，我在云仓现场把 AI 接入一线作业。下班后，我喜欢折腾软硬件，哪怕只是为了少切一次窗口、少找一次遥控器。
+
+## [OneclickAI](https://github.com/linw-dev/OneclickAI) · 在 Mac 上少切一次窗口
+
+写邮件时，我不想为了翻译一句话就切到别的应用，于是做了这个原生 macOS 菜单栏工具。配置好两家 AI 服务后，就能选中原文，在浮窗里对比译文，挑一句更合适的写回草稿。
+
+从 PDF 复制文字时多出来的换行，也能用它离线修复。
+
+<p align="center">
+  <a href="https://github.com/linw-dev/OneclickAI/blob/main/README_ZH.md#在当前编辑器里完成操作"><img src="https://raw.githubusercontent.com/linw-dev/OneclickAI/main/docs/images/comparison.png" width="420" alt="OneclickAI 浮窗展示两份示例译文，可复制、增添或替换选中文字"></a>
+</p>
+
+[v1.1.0 源码预览版](https://github.com/linw-dev/OneclickAI/releases/tag/v1.1.0) · 需要在 Mac 上用 Swift 6 [自行编译](https://github.com/linw-dev/OneclickAI/blob/main/README_ZH.md#快速开始)。
 
 ## 把遥控器接入 Home&nbsp;Assistant
 
@@ -17,12 +29,6 @@
 [![红外遥控器发出信号，BroadLink 学习按键，导出 YAML 后由用户导入 Home Assistant](./assets/infrared.svg)](https://github.com/linw-dev/broadlinkmanager-docker/blob/master/README.zh-CN.md#home-assistant-配置生成器)
 
 [NAS 部署](https://github.com/linw-dev/broadlinkmanager-docker/blob/master/README.zh-CN.md#在-nas-上快速启动) &nbsp;·&nbsp; [界面截图](https://github.com/linw-dev/broadlinkmanager-docker/blob/master/README.zh-CN.md#fork-功能截图) &nbsp;·&nbsp; [我的提交](https://github.com/linw-dev/broadlinkmanager-docker/commit/3febce977e6356d8c7eeeb2c1ed10ee49c13c215)
-
-## 在 Mac 上少切一次窗口
-
-**macOS 菜单栏工具** &nbsp; `构思中`
-
-写邮件时，我想选中一段话，翻译或润色后直接写回原处。我还打算加上摘要和格式转换功能，并把这个小工具开源。
 
 <details>
 <summary><strong>我为什么喜欢折腾</strong></summary>

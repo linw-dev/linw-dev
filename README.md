@@ -6,7 +6,19 @@
   <strong>Forward Deployed Engineer</strong> · <a href="https://github.com/linw-dev/linw-dev/blob/main/README.zh-CN.md">中文</a>
 </p>
 
-Hi, I’m **LinTnk**. I help warehouse teams use AI in their day-to-day work. At home, I tinker with hardware and software so I can spend less time hunting for remotes or switching between apps.
+Hi, I’m **LinTnk**. I help warehouse teams use AI in their day-to-day work. At home, I tinker with hardware and software so I can spend less time switching between apps or hunting for remotes.
+
+## [OneclickAI](https://github.com/linw-dev/OneclickAI) · Translating text in place
+
+I built this macOS menu bar app to translate a sentence without leaving an email draft. With two AI providers configured, you can compare translations in a floating panel and write the one you prefer back into the draft.
+
+It also fixes awkward line breaks in text copied from PDFs, entirely offline.
+
+<p align="center">
+  <a href="https://github.com/linw-dev/OneclickAI#stay-in-the-editor"><img src="https://raw.githubusercontent.com/linw-dev/OneclickAI/main/docs/images/comparison.png" width="420" alt="OneclickAI’s floating panel shows two sample translations and controls to copy, append or replace the selected text"></a>
+</p>
+
+[v1.1.0 source preview](https://github.com/linw-dev/OneclickAI/releases/tag/v1.1.0) · [Build on your Mac](https://github.com/linw-dev/OneclickAI#start-here) with Swift 6.
 
 ## Bringing my remotes into Home&nbsp;Assistant
 
@@ -17,12 +29,6 @@ To set up my AC, I can record and test each infrared command in the browser, the
 [![An IR remote sends a command to BroadLink. The user exports YAML and imports it into Home Assistant.](./assets/infrared.svg)](https://github.com/linw-dev/broadlinkmanager-docker#home-assistant-generator)
 
 [NAS setup](https://github.com/linw-dev/broadlinkmanager-docker#quick-start-on-a-nas) &nbsp;·&nbsp; [Screenshots](https://github.com/linw-dev/broadlinkmanager-docker#fork-feature-screenshots) &nbsp;·&nbsp; [Commit](https://github.com/linw-dev/broadlinkmanager-docker/commit/3febce977e6356d8c7eeeb2c1ed10ee49c13c215)
-
-## Translating text in place
-
-**macOS menu bar tool** &nbsp; `Planned`
-
-When I’m drafting an email, I’d like to select a passage, translate or polish it, and put the result right back into the draft. I plan to open-source the tool and include options to summarize and reformat text.
 
 <details>
 <summary><strong>How I got into tinkering</strong></summary>
