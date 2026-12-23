@@ -57,7 +57,7 @@
 
 Pixel 上显示「IMS 已注册」，Wi-Fi 通话却用不了。为了弄清两张卡各自走的是蜂窝网络还是 Wi-Fi，我做了 [**Pixel 助手**](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md)。现在可以沿着时间轴回看 WLAN 语音什么时候恢复，再对照当时的 4G 和 5G 信号变化。
 
-[界面截图](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md#界面预览) · [设备与权限](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md#设备与权限) · [从源码构建](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md#从源码构建)
+[在线体验采集回放](https://linw-dev.github.io/pixel-helper/replay.html) · [界面截图](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md#界面预览) · [设备与权限](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md#设备与权限) · [从源码构建](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md#从源码构建)
 
 <details>
 <summary><strong>采集了 65 秒，怎么只算了 15 秒？</strong></summary>
