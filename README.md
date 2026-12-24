@@ -15,7 +15,7 @@ Hi, I’m **LinTnk**. By day, I build AI tools alongside warehouse teams. By nig
 
 I built [**OneclickAI**](https://github.com/linw-dev/OneclickAI) for the Mac menu bar so I can compare two AI translations without leaving an email draft. It also fixes awkward line breaks in text copied from PDFs, entirely offline.
 
-[Source preview](https://github.com/linw-dev/OneclickAI/releases/tag/v1.2.0) · [Build](https://github.com/linw-dev/OneclickAI/blob/v1.2.0/README.md#start-here) · [Screenshots](https://github.com/linw-dev/OneclickAI/blob/v1.2.0/README.md#stay-in-your-editor)
+[Try draft review](https://linw-dev.github.io/OneclickAI/#en) · [Source preview](https://github.com/linw-dev/OneclickAI/releases/tag/v1.3.0) · [Build](https://github.com/linw-dev/OneclickAI/blob/v1.3.0/README.md#start-here) · [Screenshots](https://github.com/linw-dev/OneclickAI/blob/v1.3.0/README.md#stay-in-your-editor)
 
 <details>
 <summary><strong>When does ↵ become a space?</strong></summary>
@@ -30,7 +30,7 @@ These three examples come from the tests. Each ↵ marks a line break.
 
 I check the characters on both sides of the break. English words usually need a space. I skip the space between Chinese characters or after a hyphen. An empty line still starts a new paragraph.
 
-[Read the Swift rule](https://github.com/linw-dev/OneclickAI/blob/v1.2.0/Sources/OneclickCore/TextLines.swift#L163-L180) · [Check the tests](https://github.com/linw-dev/OneclickAI/blob/v1.2.0/Tests/OneclickAITests/WorkbenchTests.swift#L5-L8)
+[Read the Swift rule](https://github.com/linw-dev/OneclickAI/blob/v1.3.0/Sources/OneclickCore/TextLines.swift#L271-L300) · [Check the tests](https://github.com/linw-dev/OneclickAI/blob/v1.3.0/Tests/OneclickAITests/WorkbenchTests.swift#L5-L8)
 
 </details>
 
