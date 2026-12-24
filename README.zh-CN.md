@@ -55,18 +55,18 @@
 
 [![Pixel 助手 · Android · Kotlin](./assets/pixel-helper.svg)](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md)
 
-Pixel 上显示「IMS 已注册」，Wi-Fi 通话却用不了。我做了 [**Pixel 助手**](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md)，把每张 SIM 的注册路径和 WLAN 语音状态放在同一条时间轴上。4.1 还支持免 Root 记录网络切换，看看连上 Wi-Fi 后过了多久，Android 才确认能联网。
+Pixel 上显示「IMS 已注册」，Wi-Fi 通话却用不了。我做了 [**Pixel 助手**](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md)，把每张 SIM 的注册路径和 WLAN 语音状态放在同一条时间轴上。4.2 支持免 Root 记录并对比两次网络验证结果，采集界面也有了英文版。
 
-[免 Root 网络示例](https://linw-dev.github.io/pixel-helper/replay.html#network) · [通话回放](https://linw-dev.github.io/pixel-helper/replay.html) · [设备与权限](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md#设备与权限) · [4.1.0 源码与离线回放](https://github.com/linw-dev/pixel-helper/releases/tag/v4.1.0)
+[试试缺测的一分钟](https://linw-dev.github.io/pixel-helper/replay.html#compare) · [网络切换](https://linw-dev.github.io/pixel-helper/replay.html#network) · [通话回放](https://linw-dev.github.io/pixel-helper/replay.html) · [4.2.0 源码与离线回放](https://github.com/linw-dev/pixel-helper/releases/tag/v4.2.0)
 
 <details>
-<summary><strong>采集了 65 秒，怎么只算了 15 秒？</strong></summary>
+<summary><strong>100% 一定比 95% 稳吗？</strong></summary>
 
-我在测试里模拟了四次读数，分别在第 **0、5、15、65 秒**。最后两次读数之间空了 50 秒。这段时间里，手机一直掉线了，还是采集暂停了？
+[这个例子](https://linw-dev.github.io/pixel-helper/replay.html#compare)里有两段 10 分钟的记录。第一段有 **9 分半**通过了 Android 联网验证。第二段只采到 **9 分钟**，全部通过，剩下 1 分钟缺测。
 
-采样间隔设为 5 秒时，我把超过 12.5 秒的空档标为未知。这样，只有前 **15 秒**参与在线率计算，剩下的 50 秒仍然保留在时间轴上。
+如果缺的那一分钟一直没通过验证，第二段全程只有 **90%**。如果全部通过，就有 **100%**。在回放里切换这两种情况，比较结果会跟着改变。示例用的是模拟数据，在浏览器里就能试。
 
-[看 Kotlin 实现](https://github.com/linw-dev/pixel-helper/blob/v4.1.0/src/cn/lin/wificalling/WatchLog.kt#L226-L245) · [看四次采样](https://github.com/linw-dev/pixel-helper/blob/v4.1.0/tests/WatchLogTest.java#L16-L33)
+[看 Kotlin 算法](https://github.com/linw-dev/pixel-helper/blob/v4.2.0/src/cn/lin/wificalling/WatchLog.kt#L85-L106) · [看测试用例](https://github.com/linw-dev/pixel-helper/blob/v4.2.0/tests/WatchLogTest.java#L59-L72) · [改变网络使用时长](https://linw-dev.github.io/pixel-helper/replay.html#mix) · [设备与权限](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md#设备与权限)
 
 </details>
 
