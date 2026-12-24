@@ -55,18 +55,18 @@ This is my unofficial fork of [Tomer Klein’s original project](https://github.
 
 [![Pixel Helper · Android · Kotlin](./assets/pixel-helper.svg)](https://github.com/linw-dev/pixel-helper)
 
-My Pixel can show “IMS registered” while Wi-Fi Calling is unavailable. I built [**Pixel Helper**](https://github.com/linw-dev/pixel-helper) to see each SIM’s registration path and Wi-Fi voice status on one timeline. With 4.1, I can also track how long Android takes to validate Wi-Fi after a switch, without root.
+My Pixel can show “IMS registered” while Wi-Fi Calling is unavailable. I built [**Pixel Helper**](https://github.com/linw-dev/pixel-helper) to put each SIM’s registration path and Wi-Fi voice status on one timeline. In 4.2, I can also record and compare Android’s network checks without root. The recorder works in English and Chinese.
 
-[Network demo · no root](https://linw-dev.github.io/pixel-helper/replay.html#network) · [Wi-Fi Calling demo](https://linw-dev.github.io/pixel-helper/replay.html) · [Device support](https://github.com/linw-dev/pixel-helper#device-support) · [4.1.0 source and offline viewer](https://github.com/linw-dev/pixel-helper/releases/tag/v4.1.0)
+[Try the missing minute](https://linw-dev.github.io/pixel-helper/replay.html#compare) · [Network replay](https://linw-dev.github.io/pixel-helper/replay.html#network) · [Wi-Fi Calling replay](https://linw-dev.github.io/pixel-helper/replay.html) · [4.2.0 source and offline viewer](https://github.com/linw-dev/pixel-helper/releases/tag/v4.2.0)
 
 <details>
-<summary><strong>Where did 50 seconds go?</strong></summary>
+<summary><strong>Does 100% beat 95%?</strong></summary>
 
-One test simulates a phone reporting its status at **0, 5, 15 and 65 seconds**. The last two readings are 50 seconds apart. Was the phone offline that whole time, or did sampling pause?
+In [this example](https://linw-dev.github.io/pixel-helper/replay.html#compare), Android validated Wi-Fi for **9½ of 10 minutes** in the first recording. In the second, validation passed for all **9 observed minutes**. The remaining minute is missing.
 
-With a five-second sampling interval, I count gaps longer than 12.5 seconds as unknown. That leaves **15 seconds** of observations for the availability calculation. The missing 50 seconds still show up on the timeline.
+If validation failed for that whole minute, the second result falls to **90%**. If it passed, the result stays at **100%**. Try both outcomes on the timeline. The example runs in your browser with simulated data.
 
-[Read the Kotlin rule](https://github.com/linw-dev/pixel-helper/blob/v4.1.0/src/cn/lin/wificalling/WatchLog.kt#L226-L245) · [See the four samples](https://github.com/linw-dev/pixel-helper/blob/v4.1.0/tests/WatchLogTest.java#L16-L33)
+[Read the Kotlin calculation](https://github.com/linw-dev/pixel-helper/blob/v4.2.0/src/cn/lin/wificalling/WatchLog.kt#L85-L106) · [See the test](https://github.com/linw-dev/pixel-helper/blob/v4.2.0/tests/WatchLogTest.java#L59-L72) · [Compare time on each network](https://linw-dev.github.io/pixel-helper/replay.html#mix) · [Device support](https://github.com/linw-dev/pixel-helper#device-support)
 
 </details>
 
