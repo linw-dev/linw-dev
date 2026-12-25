@@ -55,9 +55,9 @@
 
 [![Pixel 助手 · Android · Kotlin](./assets/pixel-helper.svg)](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md)
 
-Pixel 上显示「IMS 已注册」，Wi-Fi 通话却用不了。我做了 [**Pixel 助手**](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md)，把每张 SIM 的注册路径和 WLAN 语音状态放在同一条时间轴上。4.2 支持免 Root 记录并对比两次网络验证结果，采集界面也有了英文版。
+Pixel 上显示「IMS 已注册」，Wi-Fi 通话却用不了。我做了 [**Pixel 助手**](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md)，把每张 SIM 的注册路径和 WLAN 语音状态放在同一条时间轴上。我把网络采集做成了独立的中英文应用，适用于 Android 13 及以上。无需 Root，不申请定位或联网权限，也能回看 Wi-Fi、移动网络和 VPN 的切换。
 
-[试试缺测的一分钟](https://linw-dev.github.io/pixel-helper/replay.html#compare) · [网络切换](https://linw-dev.github.io/pixel-helper/replay.html#network) · [通话回放](https://linw-dev.github.io/pixel-helper/replay.html) · [4.2.0 源码与离线回放](https://github.com/linw-dev/pixel-helper/releases/tag/v4.2.0)
+[**网络采集版 4.3**](https://linw-dev.github.io/pixel-helper/recorder.html?lang=zh) · [回放 35 秒网络中断](https://linw-dev.github.io/pixel-helper/replay.html#five-minutes) · [通话回放](https://linw-dev.github.io/pixel-helper/replay.html) · [实测记录](https://github.com/linw-dev/pixel-helper/blob/main/docs/validation.md)
 
 <details>
 <summary><strong>100% 一定比 95% 稳吗？</strong></summary>
@@ -66,7 +66,7 @@ Pixel 上显示「IMS 已注册」，Wi-Fi 通话却用不了。我做了 [**Pix
 
 如果缺的那一分钟一直没通过验证，第二段全程只有 **90%**。如果全部通过，就有 **100%**。在回放里切换这两种情况，比较结果会跟着改变。示例用的是模拟数据，在浏览器里就能试。
 
-[看 Kotlin 算法](https://github.com/linw-dev/pixel-helper/blob/v4.2.0/src/cn/lin/wificalling/WatchLog.kt#L85-L106) · [看测试用例](https://github.com/linw-dev/pixel-helper/blob/v4.2.0/tests/WatchLogTest.java#L59-L72) · [改变网络使用时长](https://linw-dev.github.io/pixel-helper/replay.html#mix) · [设备与权限](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md#设备与权限)
+[看 Kotlin 算法](https://github.com/linw-dev/pixel-helper/blob/08eb8391a528d5927dce5bfc18aff51bc0a63cd8/src/cn/lin/wificalling/WatchLog.kt#L85-L106) · [看测试用例](https://github.com/linw-dev/pixel-helper/blob/08eb8391a528d5927dce5bfc18aff51bc0a63cd8/tests/WatchLogTest.java#L59-L72) · [改变网络使用时长](https://linw-dev.github.io/pixel-helper/replay.html#mix) · [设备与权限](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md#设备与权限)
 
 </details>
 
