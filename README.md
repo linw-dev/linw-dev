@@ -55,9 +55,9 @@ This is my unofficial fork of [Tomer Klein’s original project](https://github.
 
 [![Pixel Helper · Android · Kotlin](./assets/pixel-helper.svg)](https://github.com/linw-dev/pixel-helper)
 
-My Pixel can show “IMS registered” while Wi-Fi Calling is unavailable. I built [**Pixel Helper**](https://github.com/linw-dev/pixel-helper) to put each SIM’s registration path and Wi-Fi voice status on one timeline. In 4.2, I can also record and compare Android’s network checks without root. The recorder works in English and Chinese.
+My Pixel can show “IMS registered” while Wi-Fi Calling is unavailable. I built [**Pixel Helper**](https://github.com/linw-dev/pixel-helper) to put each SIM’s registration path and Wi-Fi voice status on one timeline. I also made a standalone recorder for Android 13+. In English or Chinese, you can replay Wi-Fi, mobile and VPN changes without root, location or internet permission.
 
-[Try the missing minute](https://linw-dev.github.io/pixel-helper/replay.html#compare) · [Network replay](https://linw-dev.github.io/pixel-helper/replay.html#network) · [Wi-Fi Calling replay](https://linw-dev.github.io/pixel-helper/replay.html) · [4.2.0 source and offline viewer](https://github.com/linw-dev/pixel-helper/releases/tag/v4.2.0)
+[**Recorder 4.3 for Android**](https://linw-dev.github.io/pixel-helper/recorder.html?lang=en) · [Replay a 35-second interruption](https://linw-dev.github.io/pixel-helper/replay.html#five-minutes) · [Wi-Fi Calling replay](https://linw-dev.github.io/pixel-helper/replay.html) · [Test results](https://github.com/linw-dev/pixel-helper/blob/main/docs/validation.md#recorder-430)
 
 <details>
 <summary><strong>Does 100% beat 95%?</strong></summary>
@@ -66,7 +66,7 @@ In [this example](https://linw-dev.github.io/pixel-helper/replay.html#compare), 
 
 If validation failed for that whole minute, the second result falls to **90%**. If it passed, the result stays at **100%**. Try both outcomes on the timeline. The example runs in your browser with simulated data.
 
-[Read the Kotlin calculation](https://github.com/linw-dev/pixel-helper/blob/v4.2.0/src/cn/lin/wificalling/WatchLog.kt#L85-L106) · [See the test](https://github.com/linw-dev/pixel-helper/blob/v4.2.0/tests/WatchLogTest.java#L59-L72) · [Compare time on each network](https://linw-dev.github.io/pixel-helper/replay.html#mix) · [Device support](https://github.com/linw-dev/pixel-helper#device-support)
+[Read the Kotlin calculation](https://github.com/linw-dev/pixel-helper/blob/08eb8391a528d5927dce5bfc18aff51bc0a63cd8/src/cn/lin/wificalling/WatchLog.kt#L85-L106) · [See the test](https://github.com/linw-dev/pixel-helper/blob/08eb8391a528d5927dce5bfc18aff51bc0a63cd8/tests/WatchLogTest.java#L59-L72) · [Compare time on each network](https://linw-dev.github.io/pixel-helper/replay.html#mix) · [Device support](https://github.com/linw-dev/pixel-helper#device-support)
 
 </details>
 
