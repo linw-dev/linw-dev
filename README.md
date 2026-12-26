@@ -55,9 +55,9 @@ This is my unofficial fork of [Tomer Klein’s original project](https://github.
 
 [![Pixel Helper · Android · Kotlin](./assets/pixel-helper.svg)](https://github.com/linw-dev/pixel-helper)
 
-My Pixel can show “IMS registered” while Wi-Fi Calling is unavailable. I built [**Pixel Helper**](https://github.com/linw-dev/pixel-helper) to put each SIM’s registration path and Wi-Fi voice status on one timeline. I also made a standalone recorder for Android 13+. In English or Chinese, you can replay Wi-Fi, mobile and VPN changes without root, location or internet permission.
+My Pixel can show “IMS registered” while Wi-Fi Calling is unavailable. I built [**Pixel Helper**](https://github.com/linw-dev/pixel-helper) to compare both SIMs and replay the selected SIM’s registration path and voice status in the full app. In the standalone Android 13+ recorder, tap [**Mark now**](https://linw-dev.github.io/pixel-helper/media/marks-en.mp4) when a video stalls and replay the nearby Wi-Fi, mobile or VPN readings. It works in English and Chinese without root, location or internet permission.
 
-[**Android APK and setup**](https://linw-dev.github.io/pixel-helper/recorder.html?lang=en) · [What happened between checks?](https://linw-dev.github.io/pixel-helper/replay.html?lang=en#between) · [Wi-Fi Calling replay](https://linw-dev.github.io/pixel-helper/replay.html?lang=en) · [Test results](https://github.com/linw-dev/pixel-helper/blob/main/docs/validation.md#recorder-450)
+[**Android APK and setup**](https://linw-dev.github.io/pixel-helper/recorder.html?lang=en) · [What happened between checks?](https://linw-dev.github.io/pixel-helper/replay.html?lang=en#between) · [Wi-Fi Calling replay](https://linw-dev.github.io/pixel-helper/replay.html?lang=en) · [Test results](https://github.com/linw-dev/pixel-helper/blob/main/docs/validation.md#recorder-460)
 
 <details>
 <summary><strong>Does 100% beat 95%?</strong></summary>
