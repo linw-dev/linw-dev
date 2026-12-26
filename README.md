@@ -57,7 +57,7 @@ This is my unofficial fork of [Tomer Klein’s original project](https://github.
 
 My Pixel can show “IMS registered” while Wi-Fi Calling is unavailable. I built [**Pixel Helper**](https://github.com/linw-dev/pixel-helper) to put each SIM’s registration path and Wi-Fi voice status on one timeline. I also made a standalone recorder for Android 13+. In English or Chinese, you can replay Wi-Fi, mobile and VPN changes without root, location or internet permission.
 
-[**Android APK and setup**](https://linw-dev.github.io/pixel-helper/recorder.html?lang=en) · [No network or no readings?](https://linw-dev.github.io/pixel-helper/replay.html?lang=en#five-minutes) · [Wi-Fi Calling replay](https://linw-dev.github.io/pixel-helper/replay.html?lang=en) · [Test results](https://github.com/linw-dev/pixel-helper/blob/main/docs/validation.md#recorder-440)
+[**Android APK and setup**](https://linw-dev.github.io/pixel-helper/recorder.html?lang=en) · [What happened between checks?](https://linw-dev.github.io/pixel-helper/replay.html?lang=en#between) · [Wi-Fi Calling replay](https://linw-dev.github.io/pixel-helper/replay.html?lang=en) · [Test results](https://github.com/linw-dev/pixel-helper/blob/main/docs/validation.md#recorder-450)
 
 <details>
 <summary><strong>Does 100% beat 95%?</strong></summary>

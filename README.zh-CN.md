@@ -57,7 +57,7 @@
 
 Pixel 上显示「IMS 已注册」，Wi-Fi 通话却用不了。我做了 [**Pixel 助手**](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md)，把每张 SIM 的注册路径和 WLAN 语音状态放在同一条时间轴上。我把网络采集做成了独立的中英文应用，适用于 Android 13 及以上。无需 Root，不申请定位或联网权限，也能回看 Wi-Fi、移动网络和 VPN 的切换。
 
-[**采集版 APK 与安装指南**](https://linw-dev.github.io/pixel-helper/recorder.html?lang=zh) · [35 秒未见网络，还是漏采？](https://linw-dev.github.io/pixel-helper/replay.html?lang=zh#five-minutes) · [通话回放](https://linw-dev.github.io/pixel-helper/replay.html?lang=zh) · [实测记录](https://github.com/linw-dev/pixel-helper/blob/main/docs/validation.md)
+[**采集版 APK 与安装指南**](https://linw-dev.github.io/pixel-helper/recorder.html?lang=zh) · [两次验证之间发生了什么？](https://linw-dev.github.io/pixel-helper/replay.html?lang=zh#between) · [通话回放](https://linw-dev.github.io/pixel-helper/replay.html?lang=zh) · [实测记录](https://github.com/linw-dev/pixel-helper/blob/main/docs/validation.md)
 
 <details>
 <summary><strong>100% 一定比 95% 稳吗？</strong></summary>
