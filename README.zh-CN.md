@@ -55,9 +55,9 @@
 
 [![Pixel 助手 · Android · Kotlin](./assets/pixel-helper.svg)](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md)
 
-Pixel 上显示「IMS 已注册」，Wi-Fi 通话却用不了。我做了 [**Pixel 助手**](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md)，用完整版对照两张 SIM 的通话状态，也能选一张卡回看注册路径和 WLAN 语音能力的变化。独立采集版支持 Android 13 及以上，提供中英文界面。卡顿时点[「标记此刻」](https://linw-dev.github.io/pixel-helper/media/marks-zh.mp4)，就能回看附近的 Wi-Fi、移动网络和 VPN 读数。无需 Root，不申请定位或联网权限。
+Pixel 上显示「IMS 已注册」，Wi-Fi 通话却用不了。我做了 [**Pixel 助手**](https://github.com/linw-dev/pixel-helper/blob/main/README.zh-CN.md)，用完整版对照两张 SIM 的通话状态，也能选一张卡回看注册路径和 WLAN 语音能力的变化。独立采集版支持 Android 13 及以上，提供中英文界面。卡顿时点「标记此刻」，就能[回看前后各一分钟](https://linw-dev.github.io/pixel-helper/media/history-zh.mp4)的 Wi-Fi、移动网络和 VPN 读数。无需 Root，不申请定位或联网权限。
 
-[**采集版 APK 与安装指南**](https://linw-dev.github.io/pixel-helper/recorder.html?lang=zh) · [两次验证之间发生了什么？](https://linw-dev.github.io/pixel-helper/replay.html?lang=zh#between) · [通话回放](https://linw-dev.github.io/pixel-helper/replay.html?lang=zh) · [实测记录](https://github.com/linw-dev/pixel-helper/blob/main/docs/validation.md)
+[**采集版 APK 与安装指南**](https://linw-dev.github.io/pixel-helper/recorder.html?lang=zh) · [同为 90%，一次 60 秒还是六次 10 秒？](https://linw-dev.github.io/pixel-helper/replay.html?lang=zh#patterns) · [通话回放](https://linw-dev.github.io/pixel-helper/replay.html?lang=zh) · [实测记录](https://github.com/linw-dev/pixel-helper/blob/main/docs/validation.md)
 
 <details>
 <summary><strong>100% 一定比 95% 稳吗？</strong></summary>
