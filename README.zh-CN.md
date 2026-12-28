@@ -15,7 +15,11 @@
 
 写邮件时，我不想为翻译一句话切换窗口，就做了 [**OneclickAI**](https://github.com/linw-dev/OneclickAI)。在 Mac 上选中原文，对比两份 AI 译文，选一份写回草稿。它还能离线修复从 PDF 复制出来的断行。
 
-[试试 15:00 的会议通知](https://linw-dev.github.io/OneclickAI/#zh) · [找回漏掉的任务](https://linw-dev.github.io/OneclickAI/#zh/tasks) · [离线对比自己的草稿](https://github.com/linw-dev/OneclickAI/blob/v1.6.1/Portable/README.md) · [v1.6.1 预览版](https://github.com/linw-dev/OneclickAI/releases/tag/v1.6.1) · [安装 Mac 预览版（未公证）](https://github.com/linw-dev/OneclickAI/blob/v1.6.1/README_ZH.md#mac-应用) · [界面截图](https://github.com/linw-dev/OneclickAI/blob/v1.6.1/README_ZH.md#在原来的编辑器里使用)
+要在其他应用里处理选中文字，跟着系统设置旁的浮窗授权即可。离线对比草稿可以跳过这一步。
+
+[试试 15:00 的会议通知](https://linw-dev.github.io/OneclickAI/#zh) · [找回漏掉的任务](https://linw-dev.github.io/OneclickAI/#zh/tasks) · [离线对比自己的草稿](https://github.com/linw-dev/OneclickAI/blob/v1.6.2/Portable/README.md) · [界面截图](https://github.com/linw-dev/OneclickAI/blob/v1.6.2/README_ZH.md#在原来的编辑器里使用)
+
+[**下载 Mac 版 DMG（未公证）**](https://github.com/linw-dev/OneclickAI/releases/download/v1.6.2/OneclickAI-1.6.2-macOS-universal-adhoc.dmg) · [安装与授权指南](https://github.com/linw-dev/OneclickAI/blob/v1.6.2/README_ZH.md#mac-应用) · [v1.6.2 预览版](https://github.com/linw-dev/OneclickAI/releases/tag/v1.6.2)
 
 <details>
 <summary><strong>删掉换行，要不要补个空格？</strong></summary>
@@ -30,7 +34,7 @@
 
 我会看断行两侧的字符。英文单词之间通常要留空格，中文字符之间、连字符后面就直接接上。遇到空行，保留分段。
 
-[看 Swift 实现](https://github.com/linw-dev/OneclickAI/blob/v1.6.1/Sources/OneclickCore/TextLines.swift#L662-L706) · [看测试用例](https://github.com/linw-dev/OneclickAI/blob/v1.6.1/Tests/OneclickAITests/WorkbenchTests.swift#L5-L8)
+[看 Swift 实现](https://github.com/linw-dev/OneclickAI/blob/v1.6.2/Sources/OneclickCore/TextLines.swift#L662-L706) · [看测试用例](https://github.com/linw-dev/OneclickAI/blob/v1.6.2/Tests/OneclickAITests/WorkbenchTests.swift#L5-L8)
 
 </details>
 
