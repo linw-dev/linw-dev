@@ -15,7 +15,7 @@ Hi, I’m **LinTnk**. By day, I build AI tools alongside warehouse teams. By nig
 
 I built [**OneclickAI**](https://github.com/linw-dev/OneclickAI) for the Mac menu bar so I can compare two AI translations without leaving an email draft. It also fixes awkward line breaks in text copied from PDFs, entirely offline.
 
-[Try the 15:00 meeting](https://linw-dev.github.io/OneclickAI/#en) · [Find a missing task](https://linw-dev.github.io/OneclickAI/#en/tasks) · [Compare your own drafts offline](https://github.com/linw-dev/OneclickAI/blob/v1.6.0/Portable/README.md) · [v1.6.0 preview](https://github.com/linw-dev/OneclickAI/releases/tag/v1.6.0) · [Build on Mac](https://github.com/linw-dev/OneclickAI/blob/v1.6.0/README.md#mac-app) · [Screenshots](https://github.com/linw-dev/OneclickAI/blob/v1.6.0/README.md#stay-in-your-editor)
+[Try the 15:00 meeting](https://linw-dev.github.io/OneclickAI/#en) · [Find a missing task](https://linw-dev.github.io/OneclickAI/#en/tasks) · [Compare your own drafts offline](https://github.com/linw-dev/OneclickAI/blob/v1.6.0/Portable/README.md) · [v1.6.0 preview](https://github.com/linw-dev/OneclickAI/releases/tag/v1.6.0) · [Install the Mac preview (not notarized)](https://github.com/linw-dev/OneclickAI/blob/main/README.md#mac-app) · [Screenshots](https://github.com/linw-dev/OneclickAI/blob/v1.6.0/README.md#stay-in-your-editor)
 
 <details>
 <summary><strong>When does ↵ become a space?</strong></summary>

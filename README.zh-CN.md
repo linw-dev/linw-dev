@@ -15,7 +15,7 @@
 
 写邮件时，我不想为翻译一句话切换窗口，就做了 [**OneclickAI**](https://github.com/linw-dev/OneclickAI)。在 Mac 上选中原文，对比两份 AI 译文，选一份写回草稿。它还能离线修复从 PDF 复制出来的断行。
 
-[试试 15:00 的会议通知](https://linw-dev.github.io/OneclickAI/#zh) · [找回漏掉的任务](https://linw-dev.github.io/OneclickAI/#zh/tasks) · [离线对比自己的草稿](https://github.com/linw-dev/OneclickAI/blob/v1.6.0/Portable/README.md) · [v1.6.0 预览版](https://github.com/linw-dev/OneclickAI/releases/tag/v1.6.0) · [在 Mac 上编译](https://github.com/linw-dev/OneclickAI/blob/v1.6.0/README_ZH.md#mac-应用) · [界面截图](https://github.com/linw-dev/OneclickAI/blob/v1.6.0/README_ZH.md#在原来的编辑器里使用)
+[试试 15:00 的会议通知](https://linw-dev.github.io/OneclickAI/#zh) · [找回漏掉的任务](https://linw-dev.github.io/OneclickAI/#zh/tasks) · [离线对比自己的草稿](https://github.com/linw-dev/OneclickAI/blob/v1.6.0/Portable/README.md) · [v1.6.0 预览版](https://github.com/linw-dev/OneclickAI/releases/tag/v1.6.0) · [安装 Mac 预览版（未公证）](https://github.com/linw-dev/OneclickAI/blob/main/README_ZH.md#mac-应用) · [界面截图](https://github.com/linw-dev/OneclickAI/blob/v1.6.0/README_ZH.md#在原来的编辑器里使用)
 
 <details>
 <summary><strong>删掉换行，要不要补个空格？</strong></summary>
