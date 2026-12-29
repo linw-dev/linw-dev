@@ -13,30 +13,11 @@
 
 [![OneclickAI · macOS · Swift](./assets/oneclick.svg)](https://github.com/linw-dev/OneclickAI)
 
-写邮件时，我不想为翻译一句话切换窗口，就做了 [**OneclickAI**](https://github.com/linw-dev/OneclickAI)。在 Mac 上选中原文，按住菜单栏的星光图标，拖到「翻译」松开，就能对比两份 AI 译文，选一份写回草稿。命令行工具还能离线修复从 PDF 复制出来的断行。
+写邮件时，我不想为翻译一句话来回切换窗口，就做了 [**OneclickAI**](https://github.com/linw-dev/OneclickAI)。现在，选中原文，点一下 Mac 菜单栏的星光图标，就能从扇形菜单里选「翻译」「润色」或「总结」。我会先在草稿旁看一眼结果，满意了再点「回填替换」。
 
-要在其他应用里处理选中文字，跟着系统设置旁的浮窗授权即可。用离线 HTML 对比草稿无需授权。
+[**用例文试试扇形菜单**](https://linw-dev.github.io/OneclickAI/#zh) · [Mac 界面截图](https://github.com/linw-dev/OneclickAI/blob/main/README_ZH.md) · [安装与授权指南](https://github.com/linw-dev/OneclickAI/blob/main/README_ZH.md#mac-应用)
 
-[试试 15:00 的会议通知](https://linw-dev.github.io/OneclickAI/#zh) · [找回漏掉的任务](https://linw-dev.github.io/OneclickAI/#zh/tasks) · [离线对比自己的草稿](https://github.com/linw-dev/OneclickAI/blob/v1.8.0/Portable/README.md) · [界面截图](https://github.com/linw-dev/OneclickAI/blob/v1.8.0/README_ZH.md#菜单栏快捷操作)
-
-[**下载 Mac 版 DMG（未公证）**](https://github.com/linw-dev/OneclickAI/releases/download/v1.8.0/OneclickAI-1.8.0-macOS-universal-adhoc.dmg) · [安装与授权指南](https://github.com/linw-dev/OneclickAI/blob/v1.8.0/README_ZH.md#mac-应用) · [v1.8.0 预览版](https://github.com/linw-dev/OneclickAI/releases/tag/v1.8.0)
-
-<details>
-<summary><strong>删掉换行，要不要补个空格？</strong></summary>
-
-下面是运行 `oneclick join-lines` 的三个例子，↵ 代表换行。
-
-| 从 PDF 复制 | 本地修复后 |
-| --- | --- |
-| It is a↵line break. | It is a line break. |
-| 这是一段↵测试。 | 这是一段测试。 |
-| well-↵known | well-known |
-
-我会看断行两侧的字符。英文单词之间通常要留空格，中文字符之间、连字符后面就直接接上。遇到空行，保留分段。
-
-[看 Swift 实现](https://github.com/linw-dev/OneclickAI/blob/v1.8.0/Sources/OneclickCore/TextLines.swift#L662-L706) · [看测试用例](https://github.com/linw-dev/OneclickAI/blob/v1.8.0/Tests/OneclickCoreTests/TextToolTests.swift#L58-L71)
-
-</details>
+[**下载 Mac 版 DMG（未公证）**](https://github.com/linw-dev/OneclickAI/releases/download/v1.8.0/OneclickAI-1.8.0-macOS-universal-adhoc.dmg) · [v1.8.0 预览版](https://github.com/linw-dev/OneclickAI/releases/tag/v1.8.0)
 
 [![BroadlinkManager · Home Assistant · NAS](./assets/broadlink.svg)](https://github.com/linw-dev/broadlinkmanager-docker)
 

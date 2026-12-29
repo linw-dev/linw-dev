@@ -13,30 +13,11 @@ Hi, I’m **LinTnk**. By day, I build AI tools alongside warehouse teams. By nig
 
 [![OneclickAI · macOS · Swift](./assets/oneclick.svg)](https://github.com/linw-dev/OneclickAI)
 
-I built [**OneclickAI**](https://github.com/linw-dev/OneclickAI) so I can compare two AI translations without leaving an email draft. I select a sentence, drag from the Mac menu bar sparkle to **Translate**, then choose which version to write back. The command-line tool also fixes awkward line breaks in text copied from PDFs, entirely offline.
+I built [**OneclickAI**](https://github.com/linw-dev/OneclickAI) because I kept switching windows just to translate a sentence in an email. Now I select the sentence and click the sparkle in my Mac menu bar. A fan opens with **Translate**, **Polish** and **Summarize**. I preview the result beside my draft and click **Replace** if it reads well.
 
-A floating guide beside System Settings helps you grant access to selected text in other apps. The offline HTML reviewer works without this permission.
+[**Try the fan menu with sample text**](https://linw-dev.github.io/OneclickAI/#en) · [Mac screenshots](https://github.com/linw-dev/OneclickAI/blob/main/README.md) · [Installation and permissions](https://github.com/linw-dev/OneclickAI/blob/main/README.md#mac-app)
 
-[Try the 15:00 meeting](https://linw-dev.github.io/OneclickAI/#en) · [Find a missing task](https://linw-dev.github.io/OneclickAI/#en/tasks) · [Compare your own drafts offline](https://github.com/linw-dev/OneclickAI/blob/v1.8.0/Portable/README.md) · [Screenshots](https://github.com/linw-dev/OneclickAI/blob/v1.8.0/README.md#menu-bar-shortcuts)
-
-[**Download Mac DMG (not notarized)**](https://github.com/linw-dev/OneclickAI/releases/download/v1.8.0/OneclickAI-1.8.0-macOS-universal-adhoc.dmg) · [Installation and permissions](https://github.com/linw-dev/OneclickAI/blob/v1.8.0/README.md#mac-app) · [v1.8.0 preview](https://github.com/linw-dev/OneclickAI/releases/tag/v1.8.0)
-
-<details>
-<summary><strong>When does ↵ become a space?</strong></summary>
-
-Here’s how `oneclick join-lines` handles three examples. Each ↵ marks a line break.
-
-| Copied from a PDF | Joined locally |
-| --- | --- |
-| It is a↵line break. | It is a line break. |
-| 这是一段↵测试。 | 这是一段测试。 |
-| well-↵known | well-known |
-
-I check the characters on both sides of the break. English words usually need a space. I skip the space between Chinese characters or after a hyphen. An empty line still starts a new paragraph.
-
-[Read the Swift rule](https://github.com/linw-dev/OneclickAI/blob/v1.8.0/Sources/OneclickCore/TextLines.swift#L662-L706) · [Check the tests](https://github.com/linw-dev/OneclickAI/blob/v1.8.0/Tests/OneclickCoreTests/TextToolTests.swift#L58-L71)
-
-</details>
+[**Download the Mac DMG (not notarized)**](https://github.com/linw-dev/OneclickAI/releases/download/v1.8.0/OneclickAI-1.8.0-macOS-universal-adhoc.dmg) · [v1.8.0 preview](https://github.com/linw-dev/OneclickAI/releases/tag/v1.8.0)
 
 [![BroadlinkManager · Home Assistant · NAS](./assets/broadlink.svg)](https://github.com/linw-dev/broadlinkmanager-docker)
 
