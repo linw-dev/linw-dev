@@ -13,18 +13,18 @@ Hi, I’m **LinTnk**. By day, I build AI tools alongside warehouse teams. By nig
 
 [![OneclickAI · macOS · Swift](./assets/oneclick.svg)](https://github.com/linw-dev/OneclickAI)
 
-I built [**OneclickAI**](https://github.com/linw-dev/OneclickAI) for the Mac menu bar so I can compare two AI translations without leaving an email draft. It also fixes awkward line breaks in text copied from PDFs, entirely offline.
+I built [**OneclickAI**](https://github.com/linw-dev/OneclickAI) so I can compare two AI translations without leaving an email draft. I select a sentence, drag from the Mac menu bar sparkle to **Translate**, then choose which version to write back. The command-line tool also fixes awkward line breaks in text copied from PDFs, entirely offline.
 
-A floating guide beside System Settings helps you grant access to selected text in other apps. You can skip this step to compare drafts offline.
+A floating guide beside System Settings helps you grant access to selected text in other apps. The offline HTML reviewer works without this permission.
 
-[Try the 15:00 meeting](https://linw-dev.github.io/OneclickAI/#en) · [Find a missing task](https://linw-dev.github.io/OneclickAI/#en/tasks) · [Compare your own drafts offline](https://github.com/linw-dev/OneclickAI/blob/v1.6.3/Portable/README.md) · [Screenshots](https://github.com/linw-dev/OneclickAI/blob/v1.6.3/README.md#stay-in-your-editor)
+[Try the 15:00 meeting](https://linw-dev.github.io/OneclickAI/#en) · [Find a missing task](https://linw-dev.github.io/OneclickAI/#en/tasks) · [Compare your own drafts offline](https://github.com/linw-dev/OneclickAI/blob/v1.8.0/Portable/README.md) · [Screenshots](https://github.com/linw-dev/OneclickAI/blob/v1.8.0/README.md#menu-bar-shortcuts)
 
-[**Download Mac DMG (not notarized)**](https://github.com/linw-dev/OneclickAI/releases/download/v1.6.3/OneclickAI-1.6.3-macOS-universal-adhoc.dmg) · [Installation and permissions](https://github.com/linw-dev/OneclickAI/blob/v1.6.3/README.md#mac-app) · [v1.6.3 preview](https://github.com/linw-dev/OneclickAI/releases/tag/v1.6.3)
+[**Download Mac DMG (not notarized)**](https://github.com/linw-dev/OneclickAI/releases/download/v1.8.0/OneclickAI-1.8.0-macOS-universal-adhoc.dmg) · [Installation and permissions](https://github.com/linw-dev/OneclickAI/blob/v1.8.0/README.md#mac-app) · [v1.8.0 preview](https://github.com/linw-dev/OneclickAI/releases/tag/v1.8.0)
 
 <details>
 <summary><strong>When does ↵ become a space?</strong></summary>
 
-These three examples come from the tests. Each ↵ marks a line break.
+Here’s how `oneclick join-lines` handles three examples. Each ↵ marks a line break.
 
 | Copied from a PDF | Joined locally |
 | --- | --- |
@@ -34,7 +34,7 @@ These three examples come from the tests. Each ↵ marks a line break.
 
 I check the characters on both sides of the break. English words usually need a space. I skip the space between Chinese characters or after a hyphen. An empty line still starts a new paragraph.
 
-[Read the Swift rule](https://github.com/linw-dev/OneclickAI/blob/v1.6.3/Sources/OneclickCore/TextLines.swift#L662-L706) · [Check the tests](https://github.com/linw-dev/OneclickAI/blob/v1.6.3/Tests/OneclickAITests/WorkbenchTests.swift#L5-L8)
+[Read the Swift rule](https://github.com/linw-dev/OneclickAI/blob/v1.8.0/Sources/OneclickCore/TextLines.swift#L662-L706) · [Check the tests](https://github.com/linw-dev/OneclickAI/blob/v1.8.0/Tests/OneclickCoreTests/TextToolTests.swift#L58-L71)
 
 </details>
 
